@@ -1,4 +1,4 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:BANDWIDTH=2179795,FRAME-RATE=25,RESOLUTION=1280x720,CODECS="avc1.64001f,mp4a.40.2"
-https://video-auth1.iol.pt/live_cnn/live_cnn/edge_servers/cnn-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiAzOjE6NTMgQU0maGFzaF92YWx1ZT0zakhwekdCL21KMTk0VklnUWNHSENRPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9N2E3OGI5NzctZjM4OC00NzRlLTgyNjEtYjE4NzY1NWM3NWRj
+https://video-auth1.iol.pt/live_cnn/live_cnn/edge_servers/cnn-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiAyOjQyOjMgUE0maGFzaF92YWx1ZT1KWEYydXR0bTcyWXA5SjVsNzhvWkNBPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9MDYyN2E4NjgtZWJhOS00MzNlLWFlMzAtZmI4M2FhM2M1YzU3
